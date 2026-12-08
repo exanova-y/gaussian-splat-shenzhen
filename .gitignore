@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+# Run data (frames, COLMAP databases, checkpoints, exports): tens of GB, kept local.
+# Only the run scripts are tracked.
+work/*
+!work/*.sh
